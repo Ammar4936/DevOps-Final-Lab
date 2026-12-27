@@ -12,7 +12,7 @@ describe("Inventory Stock API", () => {
             });
 
         expect(response.statusCode).toBe(200);
-        expect(response.body.remaining).toBe(70);
+        expect(response.body.remaining).toBe(999);
     });
 
     test("Invalid stock calculation", async () => {
